@@ -1,0 +1,74 @@
+{
+  "folders": [
+    {
+      "path": "./01_hello"
+    },
+    {
+      "path": "02_printf"
+    },
+    {
+      "path": "03_scanner"
+    },
+    {
+      "path": "04_function"
+    },
+    {
+      "path": "05_pointer"
+    },
+    {
+      "path": "06_module"
+    },
+    {
+      "path": "07_network"
+    },
+    {
+      "path": "08_post"
+    },
+    {
+      "path": "09_goroutine"
+    },
+    {
+      "path": "10_cli"
+    },
+    {
+      "path": "11_flag"
+    },
+    {
+      "path": "12_mitchellh"
+    },
+    {
+      "path": "13_cobra"
+    },
+    {
+      "path": "14_csv"
+    },
+    {
+      "path": "15_image"
+    },
+    {
+      "path": "16_server"
+    },
+    {
+      "path": "17_template"
+    },
+    {
+      "path": "18_get"
+    },
+    {
+      "path": "19_post"
+    },
+    {
+      "path": "20_json"
+    },
+    {
+      "path": "21_postgre"
+    },
+    {
+      "path": "22_gorm"
+    },
+    {
+      "path": "23_aws"
+    }
+  ],
+  "settings": {}
+}
